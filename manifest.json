@@ -1,9 +1,9 @@
 
 {
   "product": "PanelloLed",
-  "version": "0.0.0",
+  "version": "4.0.1",
   "hardware": "ESP32-S3",
-  "firmware_url": "",
-  "sha256": "",
-  "release_notes": "Versione iniziale"
+  "firmware_url": "INSERIRE_URL_DEL_BINARIO",
+  "sha256": "138752CD0150017F67AC21B83B9D7DF3D21B5B3E259CA6E52D7CCD4101989088",
+  "release_notes": "Prima versione OTA di test"
 }
