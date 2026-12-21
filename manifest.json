@@ -3,7 +3,7 @@
   "product": "PanelloLed",
   "version": "4.0.1",
   "hardware": "ESP32-S3",
-  "firmware_url": "INSERIRE_URL_DEL_BINARIO",
+  "firmware_url": "https://github.com/RobdanLed/PanelloLed-releases/releases/download/v4.0.1/tabellone_led_64x32_v4_fix1.ino.bin",
   "sha256": "138752CD0150017F67AC21B83B9D7DF3D21B5B3E259CA6E52D7CCD4101989088",
   "release_notes": "Prima versione OTA di test"
 }
