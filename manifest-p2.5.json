@@ -1,0 +1,12 @@
+{
+  "product": "PanelloLed",
+  "version": "1.0.0",
+  "panel_pitch_mm": 2.5,
+  "panel_width_px": 128,
+  "panel_height_px": 64,
+  "panel_width_mm": 320,
+  "panel_height_mm": 160,
+  "firmware_url": "https://github.com/RobdanLed/PanelloLed-releases/releases/download/p2.5-v1.0.0/PanelloLed_P2_5_128x64_v1_0_0.bin",
+  "sha256": "INSERISCI_QUI_SHA256_DEL_BIN",
+  "release_notes": "Prima release P2.5 128x64. Firmware dedicato a un modulo HUB75 P2.5 128x64."
+}
